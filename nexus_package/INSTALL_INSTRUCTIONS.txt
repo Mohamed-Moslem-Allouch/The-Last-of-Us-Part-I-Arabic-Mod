@@ -1,5 +1,5 @@
 ================================================================================
-THE LAST OF US PART I - ARABIC LOCALIZATION MOD (v1.0)
+THE LAST OF US PART I - ARABIC LOCALIZATION MOD (v1.2.0)
 Created by: Mohamed Moslem Allouch
 GitHub: https://github.com/Mohamed-Moslem-Allouch/The-Last-of-Us-Part-I-Arabic-Mod
 ================================================================================
@@ -7,14 +7,16 @@ GitHub: https://github.com/Mohamed-Moslem-Allouch/The-Last-of-Us-Part-I-Arabic-M
 HOW TO INSTALL (CHOOSE OPTION 1 OR OPTION 2):
 
 --------------------------------------------------------------------------------
-OPTION 1: AUTOMATED 1-CLICK INSTALLER (RECOMMENDED)
+OPTION 1: AUTOMATED 1-CLICK INSTALLER (.EXE - RECOMMENDED)
 --------------------------------------------------------------------------------
 1. Double-click the included shortcut:
    "Download_1Click_Installer.url"
-   Or visit the official GitHub Release:
-   https://github.com/Mohamed-Moslem-Allouch/The-Last-of-Us-Part-I-Arabic-Mod/releases/tag/v1.0.0
+   Or visit the latest official GitHub Release:
+   https://github.com/Mohamed-Moslem-Allouch/The-Last-of-Us-Part-I-Arabic-Mod/releases/latest
 
-2. Download "The_Last_of_Us_Part_I_Arabic_Mod_v1.0.zip" and run "TLOU_Arabic_Mod_Installer.exe".
+2. Download "The_Last_of_Us_Part_I_Arabic_Mod_v1.2.0.zip", extract ALL files
+   together (keep the "mod_data" folder next to the exe), and run
+   "TLOU_Arabic_Mod_Installer.exe" (native 23 KB C# installer).
 3. Press [1] to Install. It automatically backs up your game files and patches
    the game in ~30 seconds!
 4. Launch the game and enjoy!

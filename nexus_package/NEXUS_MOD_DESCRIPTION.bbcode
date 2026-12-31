@@ -1,16 +1,36 @@
 [center]
-[size=6][b]The Last of Us Part I - Full Arabic Localization Mod (v1.0)[/b][/size]
+[size=6][b]The Last of Us Part I - Full Arabic Localization Mod (v1.2.0)[/b][/size]
 [size=5][b]تعريب لعبة ذا لاست أوف أس الجزء الأول للكمبيوتر[/b][/size]
 [size=4][b]Created by: Mohamed Moslem Allouch[/b][/size]
 [/center]
 
 [line]
 
-[size=4][b]📖 About This Mod / نبذة عن المود[/b][/size]
-This mod brings a complete, high-quality Arabic localization to [b]The Last of Us Part I[/b] on PC, created by [b]Mohamed Moslem Allouch[/b].
-Unlike previous attempts or raw font ports that suffer from broken letter joins, 1-pixel seams, or resetting back to English on game restarts, this mod features a custom binary engine patch and dual-slot localization that keeps your Arabic subtitles active permanently!
+[size=4][b]🆕 Patch Notes - Version 1.2.0 / ملاحظات التحديث (الإصدار 1.2.0)[/b][/size]
+[list]
+[*] [b]Complete Studio-Quality Arabic Overhaul:[/b] Rewrote all [b]20,006 unique dialogue lines[/b] (Story + Systemic combat/ambient) and [b]614 in-game letters/notes[/b] into natural, cinematic Arabic with a unified [i]The Last of Us[/i] glossary (eliminating literal machine-translation mistakes like [i]"Holy shit"[/i], [i]"Hang in there"[/i], [i]"Tourist down"[/i], [i]"It's busted"[/i], etc.).
+[*] [b]100% Subtitle Coverage (Zero Leftover English):[/b] Translated all [b]28,146[/b] previously untranslated combat/ambient systemic entries plus 152 missed story lines and 40 missed notes.
+[*] [b]Fixed Bottom-to-Top Multi-Line Subtitles:[/b] Pre-wrapped long subtitles with explicit RTL base direction so multi-line conversations read naturally from top to bottom, right to left.
+[*] [b]Fixed Subtitle Flashing & Speaker Placement:[/b] Rebuilt the x86-64 executable hook to skip empty/breath cues (eliminating bare [c]:SPEAKER[/c] flashes), respect the in-game [i]Subtitle Names[/i] toggle, and pin speaker names cleanly on Line 1 (top-right).
+[*] [b]Brand-New 23 KB Native C# Installer:[/b] Replaced PyInstaller with a signed native Microsoft .NET executable — instant launch, zero temp extraction, zero false positives, and automatic detection across C:/D:/E: & Steam libraries.
+[/list]
 
-تعريب متكامل وعالي الجودة للعبة The Last of Us Part I على الكمبيوتر من إعداد [b]Mohamed Moslem Allouch[/b]. تم حل جميع مشاكل تقطيع الحروف العربية والفواصل بين الحروف المتصلة بالكامل، مع ثبات دائم للترجمة العربية دون أن تعود للإنجليزية عند إعادة تشغيل اللعبة!
+[b]أبرز تحسينات الإصدار 1.2.0 (بالعربية):[/b]
+[list]
+[*] [b]إعادة صياغة احترافية كاملة للترجمة:[/b] تحسين جميع الـ 20,006 جملة حوارية و614 وثيقة ومذكرة إلى عربية فصحى سلسة وطبيعية بدون ترجمة حرفية، مع توحيد مصطلحات اللعبة ([b]اليراعات، المصابون، النقارون، العداؤون، المنتفخون، الصيادون، فيدرا[/b]).
+[*] [b]تغطية 100% بدون أي كلمات إنجليزية متبقية:[/b] ترجمة جميع حوارات القتال والأعداء والحوارات العشوائية (أكثر من 28,000 سطر إضافي).
+[*] [b]إصلاح قراءة الأسطر من الأسفل للأعلى:[/b] تنسيق الأسطر الطويلة لتُقرأ بشكل طبيعي من الأعلى إلى الأسفل ومن اليمين إلى اليسار.
+[*] [b]إصلاح وميض الترجمة (Flashing):[/b] منع وميض أسماء المتحدثين عند الأصوات الفارغة، ووضع اسم المتحدث في السطر الأول دائماً.
+[*] [b]مثبّت جديد كلياً بلغة C# بحجم 23 كيلوبايت فقط:[/b] أسرع وأنظف بدون أي إنذارات كاذبة من مضادات الفيروسات.
+[/list]
+
+[line]
+
+[size=4][b]📖 About This Mod / نبذة عن المود[/b][/size]
+This mod brings a complete, studio-quality Arabic localization to [b]The Last of Us Part I[/b] on PC, created by [b]Mohamed Moslem Allouch[/b].
+Unlike raw font ports that suffer from broken letter joins, 1-pixel seams, backwards wrapping, or resetting back to English on game restarts, this mod features a custom binary engine patch, compact CFF Arabic fonts, and dual-slot localization that keeps your Arabic subtitles active permanently!
+
+تعريب متكامل وعالي الجودة للعبة The Last of Us Part I على الكمبيوتر من إعداد [b]Mohamed Moslem Allouch[/b]. تم حل جميع مشاكل تقطيع الحروف العربية والفواصل بين الحروف المتصلة وميض الترجمة وانعكاس الأسطر بالكامل، مع ثبات دائم للترجمة العربية دون أن تعود للإنجليزية عند إعادة تشغيل اللعبة!
 
 [line]
 
@@ -18,13 +38,11 @@ Unlike previous attempts or raw font ports that suffer from broken letter joins,
 [list]
 [*] [b]Permanent Arabic Subtitles (No Resetting on Restart):[/b] Automatically active on boot. Both English (US) and French slots load Arabic subtitles, ensuring your game never reverts to English dialogue when restarted.
 [*] [b]Seamless Cursive Arabic Script:[/b] Custom font engine rendering ensures all Arabic letters connect naturally without vertical cuts, gaps, or seams.
-[*] [b]Full Narrative Subtitles:[/b] Every story cutscene and narrative dialogue translated with high precision.
-[*] [b]Ambient & Combat Dialogue:[/b] Background conversations, enemy callouts, and systemic subtitles translated into Arabic.
-[*] [b]Document & Note Reader:[/b] All collectible notes, letters, and diary entries appear in clean Arabic when pressing the 'Read' button.
-[*] [b]Speaker Name Preservation:[/b] English character names remain cleanly aligned on the far right (e.g. [Dialogue] :SARAH).
+[*] [b]100% Narrative, Combat & Ambient Subtitles:[/b] Every cutscene, conversation, enemy callout, and background bark translated in natural Arabic.
+[*] [b]Full Document & Note Reader:[/b] All 614 collectible notes, letters, and diary entries appear in clean Arabic when pressing the 'Read' button.
+[*] [b]Speaker Name Preservation:[/b] English character names remain cleanly aligned on Line 1 right (e.g. [Dialogue] :Joel) and respect the in-game Subtitle Names option.
 [*] [b]Pristine English UI & Stability:[/b] Main menus, settings, and HUD remain in original English to ensure 100% stability and avoid memory pool crashes.
-[*] [b]1-Click Standalone Installer:[/b] Comes with an automated, ultra-fast self-contained installer executable with auto-detection and folder browser window support. No Python or command-line knowledge required.
-[*] [b]Safe with Automatic Backups:[/b] Automatically backs up your original game files before installation and supports 1-click uninstallation at any time.
+[*] [b]Safe with Automatic Backups:[/b] Automatically backs up your original game files (.orig_bak) before installation and supports 1-click uninstallation at any time.
 [/list]
 
 [line]
@@ -34,11 +52,11 @@ Unlike previous attempts or raw font ports that suffer from broken letter joins,
 [size=4][b]اختر إحدى طريقتي التثبيت التاليتين:[/b][/size]
 
 [size=4][b]Option 1 (Recommended): 1-Click Automated Installer (.exe)[/b][/size]
-[size=3]Super-fast standalone installer with automatic game detection and 1-click install/uninstall:[/size]
-👉 [url=https://github.com/Mohamed-Moslem-Allouch/The-Last-of-Us-Part-I-Arabic-Mod/releases/tag/v1.0.0][b][size=4][color=#2ecc71]Download 1-Click Installer (v1.0.0) from GitHub Release[/color][/size][/b][/url]
+[size=3]Ultra-fast 23 KB native C# installer with automatic game detection and 1-click install/uninstall:[/size]
+👉 [url=https://github.com/Mohamed-Moslem-Allouch/The-Last-of-Us-Part-I-Arabic-Mod/releases/latest][b][size=4][color=#2ecc71]Download v1.2.0 1-Click Installer from GitHub Release[/color][/size][/b][/url]
 
 [size=4][b]Option 2: Nexus Mods Files Tab Package[/b][/size]
-[size=3]Download the package from the [b]Files[/b] tab above. It includes the full mod data, the Python installer script, and a direct installer shortcut.[/size]
+[size=3]Download the package from the [b]Files[/b] tab above. It includes the full v1.2.0 mod data, the Python installer script, and a direct shortcut to the 1-click installer.[/size]
 [/center]
 
 [line]
@@ -46,8 +64,8 @@ Unlike previous attempts or raw font ports that suffer from broken letter joins,
 [size=4][b]📥 Installation Guide / طريقة التثبيت[/b][/size]
 [b]For Option 1 (1-Click Installer):[/b]
 [list=1]
-[*] Download [b]The_Last_of_Us_Part_I_Arabic_Mod_v1.0.zip[/b] from the GitHub Release link above.
-[*] Extract and run [b]TLOU_Arabic_Mod_Installer.exe[/b].
+[*] Download [b]The_Last_of_Us_Part_I_Arabic_Mod_v1.2.0.zip[/b] from the GitHub Release link above.
+[*] Extract ALL files together (keep [c]mod_data[/c] next to the exe) and run [b]TLOU_Arabic_Mod_Installer.exe[/b].
 [*] Press [b][1][/b] to install. It automatically creates backups and patches the game in ~30 seconds.
 [*] Launch the game—subtitles and notes are active immediately!
 [/list]
@@ -63,11 +81,12 @@ Unlike previous attempts or raw font ports that suffer from broken letter joins,
 [line]
 
 [size=4][b]🗑️ Uninstallation / طريقة الحذف[/b][/size]
-Run [b]TLOU_Arabic_Mod_Installer.exe[/b] and choose Option [b][2][/b]. Your original files will be restored instantly.
+Run [b]TLOU_Arabic_Mod_Installer.exe[/b] (or [b]Install_Arabic_Mod.py[/b]) and choose Option [b][2][/b]. Your original files will be restored instantly.
 
 [line]
 
-[size=4][b]❤️ Credits & Acknowledgements[/b][/size]
+[size=4][b]❤️ Credits & Open-Source Code[/b][/size]
 [b]Author & Developer:[/b] Mohamed Moslem Allouch
+[b]GitHub Source Code:[/b] [url=https://github.com/Mohamed-Moslem-Allouch/The-Last-of-Us-Part-I-Arabic-Mod]https://github.com/Mohamed-Moslem-Allouch/The-Last-of-Us-Part-I-Arabic-Mod[/url]
 Developed with love for the Arabic gaming community and all fans of The Last of Us.
 Enjoy the journey of Joel and Ellie!

@@ -38,9 +38,9 @@ def main():
                 zf.write(fp, arcname)
     print(f"Rebuilt {mod_zip} ({os.path.getsize(mod_zip):,} B)")
 
-    # 4. Rebuild The_Last_of_Us_Part_I_Arabic_Mod_v1.0.zip (standalone C# installer)
+    # 4. Rebuild The_Last_of_Us_Part_I_Arabic_Mod_v1.2.0.zip (standalone C# installer)
     pkg_dir = os.path.join(base_dir, "nexus_package")
-    out_zip = os.path.join(base_dir, "The_Last_of_Us_Part_I_Arabic_Mod_v1.0.zip")
+    out_zip = os.path.join(base_dir, "The_Last_of_Us_Part_I_Arabic_Mod_v1.2.0.zip")
     with zipfile.ZipFile(out_zip, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
         for fn in ("TLOU_Arabic_Mod_Installer.exe", "README.txt"):
             zf.write(os.path.join(pkg_dir, fn), fn)
@@ -50,8 +50,8 @@ def main():
                 zf.write(fp, os.path.relpath(fp, pkg_dir))
     print(f"Rebuilt {out_zip} ({os.path.getsize(out_zip):,} B)")
 
-    # 5. Rebuild The_Last_of_Us_Part_I_Arabic_Mod_Nexus_Edition.zip (no-exe edition)
-    out_nex = os.path.join(base_dir, "The_Last_of_Us_Part_I_Arabic_Mod_Nexus_Edition.zip")
+    # 5. Rebuild The_Last_of_Us_Part_I_Arabic_Mod_Nexus_Edition_v1.2.0.zip (no-exe edition)
+    out_nex = os.path.join(base_dir, "The_Last_of_Us_Part_I_Arabic_Mod_Nexus_Edition_v1.2.0.zip")
     with zipfile.ZipFile(out_nex, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
         for fn in ("Download_1Click_Installer.url", "INSTALL_INSTRUCTIONS.txt", "Install_Arabic_Mod.py", "README.txt"):
             zf.write(os.path.join(pkg_dir, fn), fn)
