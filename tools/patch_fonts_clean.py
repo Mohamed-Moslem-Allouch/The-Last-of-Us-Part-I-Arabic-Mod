@@ -66,22 +66,31 @@ def build_clean_compact_fonts():
     out_dir = os.path.join(ext_dir, "fonts")
     os.makedirs(out_dir, exist_ok=True)
 
-    # Collect only characters strictly needed by the Arabic mod
+    # Collect characters strictly needed by the built Arabic mod files
+    import struct
     strictly_used = set()
-    with open(os.path.join(ext_dir, "arabic_subtitles.json"), 'r', encoding='utf-8') as f:
-        subs = json.load(f)
-    for k, v in subs.items():
-        for c in v.get('ar_reshaped', ''):
-            strictly_used.add(ord(c))
+    mod_text_dir = os.path.join(base_dir, "mod_files", "text2")
+    for fn in ("fre.subtitles", "fre.subtitles-systemic", "fre.common"):
+        fpath = os.path.join(mod_text_dir, fn)
+        if os.path.exists(fpath):
+            with open(fpath, "rb") as f:
+                raw = f.read()
+            cnt = struct.unpack("<I", raw[:4])[0]
+            base = 4 + cnt * 16
+            for i in range(cnt):
+                _, off = struct.unpack("<QQ", raw[4+i*16:20+i*16])
+                end = raw.find(b"\x00", base + off)
+                txt = raw[base+off:end].decode("utf-8", errors="ignore")
+                for c in txt:
+                    cp = ord(c)
+                    # Only pull Arabic & Arabic punctuation/digits from donor font
+                    if (0x0600 <= cp <= 0x06FF) or (0xFB50 <= cp <= 0xFDFF) or (0xFE70 <= cp <= 0xFEFF):
+                        strictly_used.add(cp)
 
-    with open(os.path.join(ext_dir, "arabic_notes.json"), 'r', encoding='utf-8') as f:
-        notes = json.load(f)
-    for k, v in notes.items():
-        for c in v.get('ar_reshaped', ''):
-            strictly_used.add(ord(c))
-
-    # Basic Arabic alphabet
-    for cp in range(0x0621, 0x0653):
+    # Basic Arabic alphabet + punctuation (comma, semicolon, question mark)
+    for cp in range(0x0621, 0x064B):
+        strictly_used.add(cp)
+    for cp in (0x060C, 0x061B, 0x061F, 0x0640):
         strictly_used.add(cp)
     # Presentation Forms-B (standard Arabic reshaped forms)
     for cp in range(0xFE70, 0xFEFD):

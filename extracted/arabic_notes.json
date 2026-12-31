@@ -710,8 +710,8 @@
   "6676016875118553976": {
     "name": "TREASURE_DESC_CIT_COMPASS_1",
     "en": "17th century pocket compass, reportedly belonging to Henry Avery",
-    "ar": "17th century pocket compass, reportedly belonging to Henry Avery",
-    "ar_reshaped": "17th century pocket compass, reportedly belonging to Henry Avery"
+    "ar": "بوصلة جيب من القرن السابع عشر، يُقال إنها تعود إلى هنري أفيري",
+    "ar_reshaped": ""
   },
   "4780857596055407057": {
     "name": "JOURNAL_DESC_CIT_WATCHTOWER_MAP",
@@ -734,8 +734,8 @@
   "6927760560029549244": {
     "name": "JOURNAL_DESC_SCO_DORMITORIES",
     "en": "The Dormitories.",
-    "ar": "The Dormitories.",
-    "ar_reshaped": "The Dormitories."
+    "ar": "المهاجع.",
+    "ar_reshaped": ""
   },
   "5143629626058723251": {
     "name": "TREASURE_NOTE_MILITARY_ABANDON_ZONE_DESCRIPTION",
@@ -764,14 +764,14 @@
   "6986923799921231247": {
     "name": "TREASURE_MAL_COL_SUTURE_BAG_DESCRIPTION",
     "en": "Medical supplies with sutures, antibiotics, etc.",
-    "ar": "Medical supplies with sutures, antibiotics, etc.",
-    "ar_reshaped": "Medical supplies with sutures, antibiotics, etc."
+    "ar": "الإمدادات الطبية من الغرز والمضادات الحيوية وغيرها.",
+    "ar_reshaped": ""
   },
   "7066452332533611274": {
     "name": "TREASURE_DESC_COL_VAULT_1",
     "en": "17th century emerald bottle or flask, Mughal Empire",
-    "ar": "17th century emerald bottle or flask, Mughal Empire",
-    "ar_reshaped": "17th century emerald bottle or flask, Mughal Empire"
+    "ar": "زجاجة أو قارورة من الزمرد من القرن السابع عشر، الإمبراطورية المغولية",
+    "ar_reshaped": ""
   },
   "5960670355391908609": {
     "name": "JOURNAL_DESC_CIT_DISMAS_MURAL",
@@ -1298,8 +1298,8 @@
   "10561547444278645553": {
     "name": "NOTE_DESC_COL_TREASURY_INVENTORY_SKETCHES_TOK004",
     "en": "\\A magnificent little specimen, painted in deep indigo with a pearl saddle. Tempted to slip it into my own pocket.\\\\",
-    "ar": "\\A magnificent little specimen, painted in deep indigo with a pearl saddle. Tempted to slip it into my own pocket.\\\\",
-    "ar_reshaped": "\\A magnificent little specimen, painted in deep indigo with a pearl saddle. Tempted to slip it into my own pocket.\\\\"
+    "ar": "\\عينة صغيرة رائعة، مرسومة باللون النيلي العميق مع سرج من اللؤلؤ. يميل إلى الانزلاق في جيبي الخاص.\\\\",
+    "ar_reshaped": ""
   },
   "9872645533453581562": {
     "name": "TREASURE_MAL_COL_SALON_NOTE_DESCRIPTION",
@@ -1310,8 +1310,8 @@
   "10561545245255389131": {
     "name": "NOTE_DESC_COL_TREASURY_INVENTORY_SKETCHES_TOK006",
     "en": "\\The details in this sculpted vase are exquisite. The Mughals have a knack for working with jade. Founder al-Basra tells me their empire has entire workshops dedicated to the manufacture of such items.",
-    "ar": "\\The details in this sculpted vase are exquisite. The Mughals have a knack for working with jade. Founder al-Basra tells me their empire has entire workshops dedicated to the manufacture of such items.",
-    "ar_reshaped": "\\The details in this sculpted vase are exquisite. The Mughals have a knack for working with jade. Founder al-Basra tells me their empire has entire workshops dedicated to the manufacture of such items."
+    "ar": "\\التفاصيل الموجودة في هذه المزهرية المنحوتة رائعة. المغول لديهم موهبة في العمل مع اليشم. أخبرني مؤسس البصرة أن إمبراطوريتهم لديها ورش كاملة مخصصة لتصنيع مثل هذه العناصر.",
+    "ar_reshaped": ""
   },
   "9950850227352868668": {
     "name": "NOTE_DESC_MOTHERS_BOOK_1",
@@ -1340,20 +1340,20 @@
   "10561549643301901975": {
     "name": "NOTE_DESC_COL_TREASURY_INVENTORY_SKETCHES_TOK002",
     "en": "\\Founder al-Basra claims this bejeweled dagger belonged to Emperor Aurangzeb himself. If so, its worth is immeasurable.\\\\",
-    "ar": "\\Founder al-Basra claims this bejeweled dagger belonged to Emperor Aurangzeb himself. If so, its worth is immeasurable.\\\\",
-    "ar_reshaped": "\\Founder al-Basra claims this bejeweled dagger belonged to Emperor Aurangzeb himself. If so, its worth is immeasurable.\\\\"
+    "ar": "\\يدعي مؤسس البصرة أن هذا الخنجر المرصع بالجواهر كان يخص الإمبراطور أورنجزيب نفسه. إذا كان الأمر كذلك، فإن قيمته لا تقدر بثمن.\\\\",
+    "ar_reshaped": ""
   },
   "10561551842325158397": {
     "name": "NOTE_DESC_COL_TREASURY_INVENTORY_SKETCHES_TOK000",
     "en": "SECTION G / SHELF B\\CONTENTS - as accounted for by R. Taylor\\\\",
-    "ar": "SECTION G / SHELF B\\CONTENTS - as accounted for by R. Taylor\\\\",
-    "ar_reshaped": "SECTION G / SHELF B\\CONTENTS - as accounted for by R. Taylor\\\\"
+    "ar": "القسم ز / الرف ب\\المحتويات - كما ذكر ر. تايلور\\\\",
+    "ar_reshaped": ""
   },
   "10641344501948480661": {
     "name": "TREASURE_TRAINING_MANUAL_MOLOTOV_COVER_DESC",
     "en": "Insurgent Ordinance: Fabrication and Tactical Deployment",
-    "ar": "Insurgent Ordinance: Fabrication and Tactical Deployment",
-    "ar_reshaped": "Insurgent Ordinance: Fabrication and Tactical Deployment"
+    "ar": "قانون المتمردين: التصنيع والنشر التكتيكي",
+    "ar_reshaped": ""
   },
   "10440686404888572352": {
     "name": "TREASURE_NOTE_SUB_DEAD_KIDS_DESCRIPTION",
@@ -1544,8 +1544,8 @@
   "12085729319917620595": {
     "name": "NOTE_DESC_MOTHERS_BOOK_3_TOK002",
     "en": ": New Prison / Old Prison\\\\",
-    "ar": ": New Prison / Old Prison\\\\",
-    "ar_reshaped": ": New Prison / Old Prison\\\\"
+    "ar": ": السجن الجديد / السجن القديم\\\\",
+    "ar_reshaped": ""
   },
   "9950853525887753301": {
     "name": "NOTE_DESC_MOTHERS_BOOK_2",
@@ -1556,8 +1556,8 @@
   "12085735916987389861": {
     "name": "NOTE_DESC_MOTHERS_BOOK_3_TOK004",
     "en": ": Panama<break/>",
-    "ar": ": Panama<break/>",
-    "ar_reshaped": ": Panama<break/>"
+    "ar": ": بنما<break/>",
+    "ar_reshaped": ""
   },
   "11461700446819193521": {
     "name": "TREASURE_NOTE_SUB_RAIN_CATCHER_DESCRIPTION",
@@ -1616,14 +1616,14 @@
   "12813745689058280478": {
     "name": "TREASURE_BIL_EVACUATION_NOTICE_DESCRIPTION",
     "en": "THIS HAS BEEN CUT",
-    "ar": "THIS HAS BEEN CUT",
-    "ar_reshaped": "THIS HAS BEEN CUT"
+    "ar": "لقد تم قطع هذا",
+    "ar_reshaped": ""
   },
   "12792654603696710927": {
     "name": "TREASURE_MAP_MIL_QZ_DESCRIPTION",
     "en": "A map of the Boston Quarantine Zone",
-    "ar": "A map of the Boston Quarantine Zone",
-    "ar_reshaped": "A map of the Boston Quarantine Zone"
+    "ar": "خريطة لمنطقة الحجر الصحي في بوسطن",
+    "ar_reshaped": ""
   },
   "13035955244769744144": {
     "name": "JOURNAL_DESC_MAD_SIGIL_CONDENT",
@@ -1646,14 +1646,14 @@
   "13193223976511953597": {
     "name": "JOURNAL_DESC_MAD_SIGNAL_TOWER_RIGHT",
     "en": "Signal tower?",
-    "ar": "Signal tower?",
-    "ar_reshaped": "Signal tower?"
+    "ar": "برج الإشارة؟",
+    "ar_reshaped": ""
   },
   "12778530593211597131": {
     "name": "HUD_COL_NOTE_RES_BOWMAN_DRAWING_TEXT",
     "en": "Happy Birthday Dad!\nThe Best Clicker Killer in the Whole QZ!!!",
-    "ar": "Happy Birthday Dad!\nThe Best Clicker Killer in the Whole QZ!!!",
-    "ar_reshaped": "Happy Birthday Dad!\nThe Best Clicker Killer in the Whole QZ!!!"
+    "ar": "عيد ميلاد سعيد يا أبي!\nأفضل قاتل الفرس في منطقة QZ بأكملها !!!",
+    "ar_reshaped": ""
   },
   "12874570421127770950": {
     "name": "TREASURE_NOTE_OUT_WARNING_LEAFLET_DESCRIPTION",
@@ -1670,8 +1670,8 @@
   "13200040172885379808": {
     "name": "HUD_COL_NOTE_SEA_HUB_PET_KEY_BACK",
     "en": "900 Marion and Sixth",
-    "ar": "900 Marion and Sixth",
-    "ar_reshaped": "900 Marion and Sixth"
+    "ar": "900 ماريون والسادس",
+    "ar_reshaped": ""
   },
   "13263864092504676230": {
     "name": "TREASURE_COMIC_B_DESCRIPTION",
@@ -1688,8 +1688,8 @@
   "12766931399509440416": {
     "name": "JOURNAL_DESC_SCO_PIRATE_CONSTRUCTION",
     "en": "Water wheel for power?\\\\Elevator system?\\\\Sunken ship.\\Deliberately sunk?\\Did they take treasure up here and sink the ships to hide the entrance?\\Pirates path?",
-    "ar": "Water wheel for power?\\\\Elevator system?\\\\Sunken ship.\\Deliberately sunk?\\Did they take treasure up here and sink the ships to hide the entrance?\\Pirates path?",
-    "ar_reshaped": "Water wheel for power?\\\\Elevator system?\\\\Sunken ship.\\Deliberately sunk?\\Did they take treasure up here and sink the ships to hide the entrance?\\Pirates path?"
+    "ar": "عجلة المياه من أجل السلطة؟\\\\نظام المصعد؟\\\\سفينة غارقة.\\غرقت عمدا؟\\هل أخذوا الكنز هنا وأغرقوا السفن لإخفاء المدخل؟\\مسار القراصنة؟",
+    "ar_reshaped": ""
   },
   "13509988547103511055": {
     "name": "HUD_COL_NOTE_JACKSON_EUGENE_FIREFLY_PENDANT_TEXT",
@@ -1712,8 +1712,8 @@
   "13265902180532471297": {
     "name": "TREASURE_DESC_MAD_WATCHTOWER_STAIRS_1",
     "en": "17th century brass and ivory tankard, Germany",
-    "ar": "17th century brass and ivory tankard, Germany",
-    "ar_reshaped": "17th century brass and ivory tankard, Germany"
+    "ar": "خزان من النحاس والعاج من القرن السابع عشر، ألمانيا",
+    "ar_reshaped": ""
   },
   "13589084213385957301": {
     "name": "JOURNAL_DESC_SCO_TEW_WARNING_WALL",
@@ -1736,8 +1736,8 @@
   "13516765740378886230": {
     "name": "HUD_COL_NOTE_RES_ARCHERY_MAG_TEXT",
     "en": "Archery Magazine TEXT",
-    "ar": "Archery Magazine TEXT",
-    "ar_reshaped": "Archery Magazine TEXT"
+    "ar": "نص مجلة الرماية",
+    "ar_reshaped": ""
   },
   "13637014689725111973": {
     "name": "HUD_COL_NOTE_RES_INFECTED_LIQUOR_SAFE_TEXT",
@@ -1796,8 +1796,8 @@
   "13411295389234957602": {
     "name": "TREASURE_COMIC_F_DESCRIPTION",
     "en": "Book 6: ACCRETION<br><br>Daniela and Captain Ryan have been thrown into the Arena, where the hungry eyes of the Travelers watch as they are forced to fight to the death. Will she put aside her feelings for the captain to fight for her own survival?",
-    "ar": "Book 6: ACCRETION<br><br>Daniela and Captain Ryan have been thrown into the Arena, where the hungry eyes of the Travelers watch as they are forced to fight to the death. Will she put aside her feelings for the captain to fight for her own survival?",
-    "ar_reshaped": "Book 6: ACCRETION<br><br>Daniela and Captain Ryan have been thrown into the Arena, where the hungry eyes of the Travelers watch as they are forced to fight to the death. Will she put aside her feelings for the captain to fight for her own survival?"
+    "ar": "الكتاب السادس: التراكم<br><br>تم إلقاء دانييلا والكابتن رايان في الساحة، حيث تراقب عيون المسافرين الجائعة وهم مجبرون على القتال حتى الموت. هل ستضع جانباً مشاعرها تجاه القبطان لتقاتل من أجل بقائها؟",
+    "ar_reshaped": ""
   },
   "13836871451136545151": {
     "name": "TREASURE_NOTE_SUB_CLICKER_ROOM_DESCRIPTION",
@@ -1886,8 +1886,8 @@
   "13941878410008958362": {
     "name": "TREASURE_COMIC_N_DESCRIPTION",
     "en": "Book 14: SINGULARITY<br><br>The Travelers have been crippled… for now. Daniela's daring plan, and her seemingly miraculous escape back home, have made her a galvanizing figurehead to the Last Watch. Captain Ryan's “sacrifice” has made him a martyr, an illusion Daniela won't dispel. But how long can she keep what really happened a secret?",
-    "ar": "Book 14: SINGULARITY<br><br>The Travelers have been crippled… for now. Daniela's daring plan, and her seemingly miraculous escape back home, have made her a galvanizing figurehead to the Last Watch. Captain Ryan's “sacrifice” has made him a martyr, an illusion Daniela won't dispel. But how long can she keep what really happened a secret?",
-    "ar_reshaped": "Book 14: SINGULARITY<br><br>The Travelers have been crippled… for now. Daniela's daring plan, and her seemingly miraculous escape back home, have made her a galvanizing figurehead to the Last Watch. Captain Ryan's “sacrifice” has made him a martyr, an illusion Daniela won't dispel. But how long can she keep what really happened a secret?"
+    "ar": "الكتاب 14: التفرد<br><br>لقد أصيب المسافرون بالشلل ... في الوقت الحالي. إن خطة دانييلا الجريئة، وهروبها المعجزة على ما يبدو في المنزل، جعلت منها شخصية بارزة في Last Watch. لقد جعلته \"تضحية\" الكابتن رايان شهيدًا، وهو الوهم الذي لن تبدده دانييلا. ولكن إلى متى يمكنها إبقاء ما حدث سراً؟",
+    "ar_reshaped": ""
   },
   "14827783526028407562": {
     "name": "JOURNAL_DESC_START_RAFE_INFO_LEFT_TOK000",
@@ -1910,8 +1910,8 @@
   "14590845492564039570": {
     "name": "JOURNAL_DESC_RIV_WATER_WHEEL_TOK001",
     "en": "\\Connect the gears?\\\\",
-    "ar": "\\Connect the gears?\\\\",
-    "ar_reshaped": "\\Connect the gears?\\\\"
+    "ar": "\\ربط التروس؟\\\\",
+    "ar_reshaped": ""
   },
   "15266986790185106128": {
     "name": "TREASURE_DESC_MAN_BALCONY_1",
@@ -1940,8 +1940,8 @@
   "13601725597199208627": {
     "name": "TREASURE_NOTE_MILITARY_LOST_HILL_DESCRIPTION",
     "en": "We lost Troy Hill to the most ragtag pieces of maggot shit ever to carry a gun. Bastards are cunning, though. They stole one of our mortar launchers. We didn't stand a chance.<br><br>With this and the Strip District in their pocket, they now control the whole river. Made for a difficult retreat, there's barely half our squad left.<br><br>I just pray to God that Jeremy and Pam are still alive. They got stranded on the other side of the river.",
-    "ar": "We lost Troy Hill to the most ragtag pieces of maggot shit ever to carry a gun. Bastards are cunning, though. They stole one of our mortar launchers. We didn't stand a chance.<br><br>With this and the Strip District in their pocket, they now control the whole river. Made for a difficult retreat, there's barely half our squad left.<br><br>I just pray to God that Jeremy and Pam are still alive. They got stranded on the other side of the river.",
-    "ar_reshaped": "We lost Troy Hill to the most ragtag pieces of maggot shit ever to carry a gun. Bastards are cunning, though. They stole one of our mortar launchers. We didn't stand a chance.<br><br>With this and the Strip District in their pocket, they now control the whole river. Made for a difficult retreat, there's barely half our squad left.<br><br>I just pray to God that Jeremy and Pam are still alive. They got stranded on the other side of the river."
+    "ar": "لقد فقدنا تروي هيل بسبب أكثر قطع اليرقات المتناثرة التي تحمل سلاحًا على الإطلاق. الأوغاد ماكرون، رغم ذلك. لقد سرقوا إحدى قاذفات الهاون لدينا. لم يكن لدينا فرصة.<br><br>مع هذا ومنطقة ستريب في جيوبهم، فإنهم يسيطرون الآن على النهر بأكمله. لقد تم الاستعداد لتراجع صعب، ولم يتبق سوى نصف فريقنا بالكاد.<br><br>أنا فقط أدعو الله أن جيريمي وبام ما زالا على قيد الحياة. لقد تقطعت بهم السبل على الجانب الآخر من النهر.",
+    "ar_reshaped": ""
   },
   "15445720130962418218": {
     "name": "HUD_COL_NOTE_MED_STAIRWELL_NOTE_TEXT",
@@ -1970,8 +1970,8 @@
   "13137325634720162510": {
     "name": "TREASURE_TRAINING_MANUAL_MOLOTOV_2_DESC",
     "en": "Chapter 8<br>-Improved Radius of Incendiary Bombs<br>DEPLOYMENT<br>-Proper use of an incendiary device is important to ensure effective detonation<br>...",
-    "ar": "Chapter 8<br>-Improved Radius of Incendiary Bombs<br>DEPLOYMENT<br>-Proper use of an incendiary device is important to ensure effective detonation<br>...",
-    "ar_reshaped": "Chapter 8<br>-Improved Radius of Incendiary Bombs<br>DEPLOYMENT<br>-Proper use of an incendiary device is important to ensure effective detonation<br>..."
+    "ar": "الفصل 8<br>- تحسين نصف قطر القنابل الحارقة<br>النشر<br>- الاستخدام السليم للجهاز الحارق مهم لضمان فعالية التفجير<br>...",
+    "ar_reshaped": ""
   },
   "15579895532516060169": {
     "name": "TREASURE_FIREFLY_LOGO_DESCRIPTION",
@@ -2012,8 +2012,8 @@
   "15322320922153815762": {
     "name": "TREASURE_DESC_MAN_STAIRS_1",
     "en": "Antique tin toy seaplane",
-    "ar": "Antique tin toy seaplane",
-    "ar_reshaped": "Antique tin toy seaplane"
+    "ar": "لعبة طائرة مائية قديمة من القصدير",
+    "ar_reshaped": ""
   },
   "15844180676908015047": {
     "name": "TREASURE_MAL_COL_ATRIUM_RECORDER_DESCRIPTION",
@@ -2042,8 +2042,8 @@
   "15488424489412235596": {
     "name": "HUD_COL_NOTE_SEA_FUEL_NOTE_TEXT",
     "en": "If you need to refuel any vehicles, we have moved the fueling stations down into the parking lot of the courthouse to restrict access.  Make sure you have your military ID readily accessible.",
-    "ar": "If you need to refuel any vehicles, we have moved the fueling stations down into the parking lot of the courthouse to restrict access.  Make sure you have your military ID readily accessible.",
-    "ar_reshaped": "If you need to refuel any vehicles, we have moved the fueling stations down into the parking lot of the courthouse to restrict access.  Make sure you have your military ID readily accessible."
+    "ar": "إذا كنت بحاجة إلى تزويد أي مركبة بالوقود، فقد قمنا بنقل محطات التزود بالوقود إلى ساحة انتظار السيارات التابعة للمحكمة لتقييد الوصول إليها. تأكد من أن هويتك العسكرية يمكن الوصول إليها بسهولة.",
+    "ar_reshaped": ""
   },
   "15494648307254864455": {
     "name": "NOTE_DESC_JAILER_JOURNAL",
@@ -2072,8 +2072,8 @@
   "15658150496096150826": {
     "name": "JOURNAL_DESC_START_AUCTION_INFO_LEFT",
     "en": "\"A crow will not pluck out the eye of another crow.\"\\Honor Among Thieves.",
-    "ar": "\"A crow will not pluck out the eye of another crow.\"\\Honor Among Thieves.",
-    "ar_reshaped": "\"A crow will not pluck out the eye of another crow.\"\\Honor Among Thieves."
+    "ar": "\"لا يستطيع الغراب أن يقتلع عين غراب آخر.\"\\الشرف بين اللصوص.",
+    "ar_reshaped": ""
   },
   "16343257411926938706": {
     "name": "TREASURE_MALL_SIPHON_HOSE_DESCRIPTION",
@@ -2102,8 +2102,8 @@
   "15822674232435992958": {
     "name": "JOURNAL_DESC_COL_LIBERTALIA_VISTA_TOK000",
     "en": "LIBERTALIA\\\\",
-    "ar": "LIBERTALIA\\\\",
-    "ar_reshaped": "LIBERTALIA\\\\"
+    "ar": "ليبرتاليا\\\\",
+    "ar_reshaped": ""
   },
   "16560745789667731441": {
     "name": "JOURNAL_DESC_CIT_DISMAS_MURAL_TOK007",
@@ -2156,8 +2156,8 @@
   "13207684935780302850": {
     "name": "HUD_COL_NOTE_SEA_HUB_BANK_ROBBER_BACK",
     "en": "I feel really fucking weird right now. Sweating like a pig.\nArm's all red and black where I got bit. Can't keep my thoughts straight. \n-----\nOH SHIT! IS THIS HOW IT HAPPENS? AM I TURNING INTO ONE OF THEM???\n-----\nFUCK THAT! IF I'M GOING OUT… I'LL GO OUT LIKE A FUCKING MAN!",
-    "ar": "I feel really fucking weird right now. Sweating like a pig.\nArm's all red and black where I got bit. Can't keep my thoughts straight. \n-----\nOH SHIT! IS THIS HOW IT HAPPENS? AM I TURNING INTO ONE OF THEM???\n-----\nFUCK THAT! IF I'M GOING OUT… I'LL GO OUT LIKE A FUCKING MAN!",
-    "ar_reshaped": "I feel really fucking weird right now. Sweating like a pig.\nArm's all red and black where I got bit. Can't keep my thoughts straight. \n-----\nOH SHIT! IS THIS HOW IT HAPPENS? AM I TURNING INTO ONE OF THEM???\n-----\nFUCK THAT! IF I'M GOING OUT… I'LL GO OUT LIKE A FUCKING MAN!"
+    "ar": "أشعر حقا سخيف غريب الآن. التعرق مثل الخنزير.\nذراعي كلها حمراء وسوداء حيث تعرضت للعض. لا أستطيع إبقاء أفكاري مستقيمة.\n-----\nيا للقرف! هل هذا هو ما يحدث؟ هل أنا أتحول إلى واحد منهم؟؟؟\n-----\nاللعنة على ذلك! إذا خرجت... سأخرج مثل الرجل اللعين!",
+    "ar_reshaped": ""
   },
   "16875153950654714256": {
     "name": "JOURNAL_DESC_OPE_CISTERN",
@@ -2168,8 +2168,8 @@
   "16292713068001872433": {
     "name": "HUD_COL_NOTE_MED_SHRINE_2_NOTE_TEXT",
     "en": "Prophet -- I am a good soldier. I have already freed two wolves in your name. I will send you many more. Please honor me by letting me live long enough to see your salvation spread across this land.",
-    "ar": "Prophet -- I am a good soldier. I have already freed two wolves in your name. I will send you many more. Please honor me by letting me live long enough to see your salvation spread across this land.",
-    "ar_reshaped": "Prophet -- I am a good soldier. I have already freed two wolves in your name. I will send you many more. Please honor me by letting me live long enough to see your salvation spread across this land."
+    "ar": "النبي - أنا جندي جيد. لقد حررت بالفعل ذئبين باسمك. سأرسل لك الكثير. من فضلك أكرمني بالسماح لي بالعيش لفترة كافية لرؤية خلاصك ينتشر عبر هذه الأرض.",
+    "ar_reshaped": ""
   },
   "16757375463255227350": {
     "name": "HUD_COL_NOTE_RES_INFECTED_BAR_SAFE_TEXT",
@@ -2180,8 +2180,8 @@
   "14340859954349621790": {
     "name": "HUD_COL_NOTE_SEA_HIDDEN_CHECKPOINT_TEXT",
     "en": "Gavin,\n\nDerek got into some business with a broken window last week, he would've lost his damn leg if we hadn't rushed him back to the Serevena. I went ahead and stashed some supplies at a couple of sites downtown for any future emergencies, broken legs, infected, Derek fuck-ups, whatever.\n\nSince you're going that way anyway, can you resupply the stash at the West 2 checkpoint? Gate hasn't worked for years but the combination is the old code for West 2.\n\nAlison",
-    "ar": "Gavin,\n\nDerek got into some business with a broken window last week, he would've lost his damn leg if we hadn't rushed him back to the Serevena. I went ahead and stashed some supplies at a couple of sites downtown for any future emergencies, broken legs, infected, Derek fuck-ups, whatever.\n\nSince you're going that way anyway, can you resupply the stash at the West 2 checkpoint? Gate hasn't worked for years but the combination is the old code for West 2.\n\nAlison",
-    "ar_reshaped": "Gavin,\n\nDerek got into some business with a broken window last week, he would've lost his damn leg if we hadn't rushed him back to the Serevena. I went ahead and stashed some supplies at a couple of sites downtown for any future emergencies, broken legs, infected, Derek fuck-ups, whatever.\n\nSince you're going that way anyway, can you resupply the stash at the West 2 checkpoint? Gate hasn't worked for years but the combination is the old code for West 2.\n\nAlison"
+    "ar": "جافين،\n\nلقد دخل (ديريك) في بعض الأعمال بنافذة مكسورة الأسبوع الماضي، وكان سيفقد ساقه اللعينة إذا لم نسرع ​​به إلى فندق سيريفينا. لقد تقدمت وخبأت بعض الإمدادات في موقعين بوسط المدينة تحسبًا لأي حالات طوارئ مستقبلية، أو ساقين مكسورتين، أو مصابين، أو عبث ديريك، أو أي شيء آخر.\n\nبما أنك تسير في هذا الاتجاه على أي حال، هل يمكنك إعادة إمداد المخبأ عند نقطة التفتيش الغربية 2؟ البوابة لم تعمل منذ سنوات لكن المجموعة هي الرمز القديم لـ West 2.\n\nأليسون",
+    "ar_reshaped": ""
   },
   "16955772771947812469": {
     "name": "TREASURE_TOY_ROBOT_DESCRIPTION",
@@ -2198,8 +2198,8 @@
   "16560750187714244285": {
     "name": "JOURNAL_DESC_CIT_DISMAS_MURAL_TOK003",
     "en": "\\Avery (we are here)\\\\",
-    "ar": "\\Avery (we are here)\\\\",
-    "ar_reshaped": "\\Avery (we are here)\\\\"
+    "ar": "\\أفيري (نحن هنا)\\\\",
+    "ar_reshaped": ""
   },
   "16750543087356162322": {
     "name": "TREASURE_TILTED_BASEMENT_SAFE_DESCRIPTION",
@@ -2228,8 +2228,8 @@
   "16155777175565387671": {
     "name": "TREASURE_RILEYS_PENDANT_DESCRIPTION",
     "en": "Riley Abel\n000129",
-    "ar": "Riley Abel\n000129",
-    "ar_reshaped": "Riley Abel\n000129"
+    "ar": "رايلي أبيل\n000129",
+    "ar_reshaped": ""
   },
   "17102953013905268763": {
     "name": "JOURNAL_DESC_START_CATHEDRAL_INFO_TOK001",
@@ -2270,8 +2270,8 @@
   "16965381443503778753": {
     "name": "TREASURE_MAP_TOM_POWERPLANT_SCHEMATICS_DESCRIPTION",
     "en": "Schematics for the power plant",
-    "ar": "Schematics for the power plant",
-    "ar_reshaped": "Schematics for the power plant"
+    "ar": "مخططات لمحطة توليد الكهرباء",
+    "ar_reshaped": ""
   },
   "17491658980575083699": {
     "name": "TREASURE_TRAINING_MANUAL_SMOKE_BOMB_COVER_DESC",
@@ -2288,26 +2288,26 @@
   "17147476646720542259": {
     "name": "NOTE_DESC_PAS_TEW_TILE_WARNING",
     "en": "Death to those who stray from the path.",
-    "ar": "Death to those who stray from the path.",
-    "ar_reshaped": "Death to those who stray from the path."
+    "ar": "الموت لمن ضل عن الطريق.",
+    "ar_reshaped": ""
   },
   "16686698188394883095": {
     "name": "TREASURE_COMIC_A_DESCRIPTION",
     "en": "Book 1: TERMINATION SHOCK<br><br>Dr. Daniela Star dreams of deep space. In the year 2186, mankind has conquered the solar system, but the shackles of special relativity prevent them from going any further. At her research facility on Ganymede, Daniela is on the verge of a breakthrough that will allow humanity to finally answer the question: are we alone?",
-    "ar": "Book 1: TERMINATION SHOCK<br><br>Dr. Daniela Star dreams of deep space. In the year 2186, mankind has conquered the solar system, but the shackles of special relativity prevent them from going any further. At her research facility on Ganymede, Daniela is on the verge of a breakthrough that will allow humanity to finally answer the question: are we alone?",
-    "ar_reshaped": "Book 1: TERMINATION SHOCK<br><br>Dr. Daniela Star dreams of deep space. In the year 2186, mankind has conquered the solar system, but the shackles of special relativity prevent them from going any further. At her research facility on Ganymede, Daniela is on the verge of a breakthrough that will allow humanity to finally answer the question: are we alone?"
+    "ar": "الكتاب 1: صدمة الإنهاء<br><br>تحلم الدكتورة دانييلا ستار بالفضاء السحيق. في عام 2186، غزت البشرية النظام الشمسي، لكن أغلال النسبية الخاصة تمنعهم من المضي قدمًا. في منشأتها البحثية في جانيميد، دانييلا على وشك تحقيق إنجاز سيسمح للبشرية بالإجابة أخيرًا على السؤال: هل نحن وحدنا؟",
+    "ar_reshaped": ""
   },
   "17180370132838753536": {
     "name": "JOURNAL_DESC_SUN_CAPTAINS_TABLE",
     "en": "HONOR\\AMONG\\THIEVES",
-    "ar": "HONOR\\AMONG\\THIEVES",
-    "ar_reshaped": "HONOR\\AMONG\\THIEVES"
+    "ar": "شرف\\ضمن\\لصوص",
+    "ar_reshaped": ""
   },
   "17291676750390897627": {
     "name": "TREASURE_DIGITAL_RECORDER2_UNI_4_LAB_DESCRIPTION",
     "en": "Lab Recorder",
-    "ar": "Lab Recorder",
-    "ar_reshaped": "Lab Recorder"
+    "ar": "مسجل المختبر",
+    "ar_reshaped": ""
   },
   "16731385293644235629": {
     "name": "TREASURE_MAL_QZ_ATRIUM_KITCHEN_NOTE_DESCRIPTION",
@@ -2354,14 +2354,14 @@
   "17905706591132539814": {
     "name": "TREASURE_NOTE_HUN_FIREFLIES_LEAVE_DESCRIPTION",
     "en": "THIS HAS BEEN CUT",
-    "ar": "THIS HAS BEEN CUT",
-    "ar_reshaped": "THIS HAS BEEN CUT"
+    "ar": "لقد تم قطع هذا",
+    "ar_reshaped": ""
   },
   "17891007359480496685": {
     "name": "TREASURE_NOTE_HUN_RELOCATION_DESCRIPTION",
     "en": "THIS HAS BEEN CUT",
-    "ar": "THIS HAS BEEN CUT",
-    "ar_reshaped": "THIS HAS BEEN CUT"
+    "ar": "لقد تم قطع هذا",
+    "ar_reshaped": ""
   },
   "18245406913233033295": {
     "name": "JOURNAL_DESC_MAD_KINGS_BAY_3_TOK003",

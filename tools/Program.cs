@@ -13,12 +13,12 @@ using System.Reflection;
 [assembly: AssemblyCompany("Mohamed Moslem Allouch")]
 [assembly: AssemblyProduct("The Last of Us Part I Arabic Localization Mod")]
 [assembly: AssemblyCopyright("Copyright © 2026 Mohamed Moslem Allouch. All rights reserved.")]
-[assembly: AssemblyVersion("1.0.0.0")]
-[assembly: AssemblyFileVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.1.0.0")]
+[assembly: AssemblyFileVersion("1.1.0.0")]
 
 namespace TLOUArabicInstaller {
     class Program {
-        const string VERSION = "1.0.0";
+        const string VERSION = "1.1.0";
         const string AUTHOR = "Mohamed Moslem Allouch";
 
         [DllImport("kernel32.dll", CharSet = CharSet.Auto, SetLastError = true)]
@@ -135,6 +135,8 @@ namespace TLOUArabicInstaller {
             candidates.Add(currentDir);
             if (!string.IsNullOrEmpty(parentPath)) candidates.Add(parentPath);
             candidates.Add(@"D:\The Last of Us");
+            candidates.Add(@"E:\The Last of Us");
+            candidates.Add(@"C:\The Last of Us");
             candidates.Add(@"C:\Games\The Last of Us Part I");
             candidates.Add(@"D:\Games\The Last of Us Part I");
             candidates.Add(@"E:\Games\The Last of Us Part I");

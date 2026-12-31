@@ -2,7 +2,7 @@ import os
 import sys
 import json
 import struct
-from bidi_engine import wrap_and_reshape_doc, reshape_text
+from bidi_engine import wrap_and_reshape_doc, wrap_and_reshape_subtitle, reshape_text
 
 LANGUAGE_FRENCH_SID = 0xade282955d723c6c
 
@@ -44,13 +44,7 @@ CUSTOM_DOC_TRANSLATIONS = {
 }
 
 def is_speaker_name(sid: int, text: str) -> bool:
-    if sid in ALL_SPEAKER_SIDS:
-        return True
-    t = text.strip()
-    if len(t.split()) <= 2 and t.isalpha() and len(t) <= 15:
-        if t.lower() not in ('yeah', 'no', 'ok', 'yes', 'none', 'man'):
-            return True
-    return False
+    return sid in ALL_SPEAKER_SIDS
 
 def patch_binary_text_file(orig_path: str, replacements_by_sid: dict) -> bytes:
     """
@@ -146,8 +140,8 @@ def build_fre_subtitles(orig_eng_sub_path: str, subtitles_json_path: str, out_pa
         # Keep speaker names 100% in English
         if is_speaker_name(sid, stripped):
             continue
-        elif stripped in sub_dict and sub_dict[stripped].get('ar_reshaped'):
-            replacements[sid] = sub_dict[stripped]['ar_reshaped']
+        elif stripped in sub_dict and sub_dict[stripped].get('ar'):
+            replacements[sid] = wrap_and_reshape_subtitle(sub_dict[stripped]['ar'], first_line_chars=40, next_line_chars=46)
 
     packed = patch_binary_text_file(orig_eng_sub_path, replacements)
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
@@ -168,8 +162,8 @@ def build_fre_subtitles_systemic(orig_eng_sys_path: str, subtitles_json_path: st
         stripped = text.strip()
         if is_speaker_name(sid, stripped):
             continue
-        elif stripped in sub_dict and sub_dict[stripped].get('ar_reshaped'):
-            replacements[sid] = sub_dict[stripped]['ar_reshaped']
+        elif stripped in sub_dict and sub_dict[stripped].get('ar'):
+            replacements[sid] = wrap_and_reshape_subtitle(sub_dict[stripped]['ar'], first_line_chars=40, next_line_chars=46)
 
     packed = patch_binary_text_file(orig_eng_sys_path, replacements)
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
